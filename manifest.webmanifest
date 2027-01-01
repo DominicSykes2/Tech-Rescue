@@ -1,0 +1,11 @@
+{
+  "name": "Tech Rescue — IT Technician Toolkit",
+  "short_name": "Tech Rescue",
+  "description": "A practical IT technician support toolkit.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b121b",
+  "theme_color": "#101a27",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
