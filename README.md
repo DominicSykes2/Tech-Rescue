@@ -18,7 +18,7 @@ Open `index.html` in a modern browser. PWA installation and service-worker offli
 1. Open repository **Settings → Pages**.
 2. Under **Build and deployment**, select **Deploy from a branch**.
 3. Select **main** and **/(root)**, then Save.
-4. Wait for GitHub Pages to publish the site. The URL is usually `https://dominic sykes2.github.io/Tech-Rescue/` (remove the space: `https://dominicsykes2.github.io/Tech-Rescue/`).
+4. Wait for GitHub Pages to publish the site. The URL is usually `https://dominicsykes2.github.io/Tech-Rescue/`.
 
 ## Install
 - **Android:** open the published URL in Chrome, then use the browser menu and choose **Install app** or **Add to Home screen**.
